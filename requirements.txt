@@ -1,0 +1,12 @@
+streamlit
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+faiss-cpu
+transformers
+sentence-transformers
+huggingface-hub
+pypdf
+numpy
+pandas
